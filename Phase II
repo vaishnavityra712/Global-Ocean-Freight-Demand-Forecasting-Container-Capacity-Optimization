@@ -1,8 +1,41 @@
 PHASE II - DEMAND FORECASTING
 
-You need to estimate future demand so that the company can plan:
-- Vessel capacity.
-- Container availability.
-- Empty container repositioning.
-- Shipping schedules.
-- Freight revenue.
+Highest booking vol
+CNNGB-DEHAM: Ningbo, China → Hamburg, Germany
+1175 bookings
+
+Highest cancellation rate
+CNSHA-BEANR
+115 bookings out of 1164 - 9.88%
+
+Analysis	                             Route	              Purpose
+Demand forecasting	                   CNNGB-DEHAM	        Forecast demand on the busiest route
+Cancellation investigation	           CNSHA-BEANR	        Understand cancellation patterns
+Capacity optimization	                 Both routes	        Compare demand and capacity requirements
+
+
+Our Business Scenario
+
+How much container demand should we expect on the
+Ningbo–Hamburg(CNNGB-DEHAM) shipping route over the coming weeks?
+
+Understanding the Excel sheet we will be utilizing to analyze the business
+scenario
+
+Column                      Business Meaning
+route_id                    Shipping Route
+week_start                  Week of demand
+actual_demand_teu           Actual container demand
+forecast_demand_teu         Previously generated forecast
+forecast_error_teu          actual_demand_teu - forecast_demand_teu
+booking_count               Number of active bookings
+
+Assignment 01
+We want to compare actual demand against forecast demand
+a. Business insight for CNNGB-DEHAM
+   Sum of actual_demand_teu - sum of forecast_demand_teu
+   12,072 - 12,743.7 = -671.7
+Actual demand came in at 12,072 against a forecast of 12,743.7, 
+falling short by 671.7. Therefore, the baseline overestimated the forecast.
+
+
