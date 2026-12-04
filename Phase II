@@ -30,12 +30,48 @@ forecast_demand_teu         Previously generated forecast
 forecast_error_teu          actual_demand_teu - forecast_demand_teu
 booking_count               Number of active bookings
 
+What are we trying to figure out
+1. Situation A - Under-forecasting
+Actual demand = X
+Forecast demand = Y
+X - Y = Z
+The forecast underestimated demand by Z
+Conclusion = insufficient planning for shipping capacity
+
+2. Situation B - Over-forecasting
+Actual demand = <X (less value than forecasted demand)
+Forecast demand = >Y (More value than actual demand)
+X - Y = Z
+The forecast overestimated demand by Z
+Conclusion = Excess planned capacity
+
+we will do the following:
+-Interpret the demand trend.
+-Create an Actual vs Forecast line chart.
+-Identify demand fluctuations.
+-Calculate MAPE, WAPE, and Forecast Bias.
+-Build our own forecasting model.
+
+
 Assignment 01
 We want to compare actual demand against forecast demand
 a. Business insight for CNNGB-DEHAM
    Sum of actual_demand_teu - sum of forecast_demand_teu
    12,072 - 12,743.7 = -671.7
-Actual demand came in at 12,072 against a forecast of 12,743.7, 
+ Actual demand came in at 12,072 against a forecast of 12,743.7, 
 falling short by 671.7. Therefore, the baseline overestimated the forecast.
+The forecast overestimated demand = 671.7 TEU 
+Overall overestimation relative to actual demand:
+(671.7/12,072)*100 = 5.56% = OVERESTIMATION/ACTUAL DEMAND*100
 
+Assignment 02 - Build the Actual VS Forecast Chart
+   
+* INSERT IMAGE *
+
+questions:
+1. Where does the actual demand rise sharply?
+2. Where does the forecast significantly overestimate actual demand?
+3. Does the forecast consistently follow the actual demand pattern?
+
+Assignment 03
 
