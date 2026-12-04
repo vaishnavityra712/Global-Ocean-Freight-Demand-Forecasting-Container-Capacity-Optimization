@@ -101,13 +101,18 @@ Because the two metrics calculate errors differently.
 - WAPE gives higher-demand weeks more influence.
 
 FORECAST BIAS = +5.56%
-The model predicted more demand than actually occured over the entire period - Overforecasted.
+The model predicted more demand than actually occurred over the entire period - Overforecasted.
 
 OVERVIEW:
-MAPE 19.85% = Average weekly forecast error is approx 19.85%.
+MAPE 19.85% = Average weekly forecast error is approx. 19.85%.
 WAPE 23.48% = Total Abs forecast error is 23.48% of total actual demand.
 Bias +5.56% = Total model forecast 5.56% more demand than actually occurred over the full period.
 
 Business Interpretation
 A consistently high positive bias can lead to excess capacity planning,
 underutilized containers, and additional operating costs.
+
+
+DIAGNOSE FORECAST ERRORS
+Identifying the weeks which had the largest forecast errorS
+<img src="images/screenshot.png" alt="Project Screenshot" width="600">
