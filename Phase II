@@ -120,4 +120,6 @@ Identifying the weeks which had the largest forecast errorS
 Over-forecasted weeks - 2nd Feb, 4th May and 31st Aug
 Under-forecasted weeks - 9th Mar and 2nd Mar.
 
-
+We'll check the reason for over-forecast on 2nd of Feb
+Let's take the sum of actual_demand_teu for the 4 weeks before the 2nd of Feb to find the moving average to understand the forecast
+Average_4week_bfr_2nd = 311.75
