@@ -133,7 +133,7 @@ Actual demand for 9th feb 2026 - 214
 Forecast demand for 9th feb 2026 - 247.8
 
 1. Calculate demand recovery
-(demand(9th)-demand(2nd)/demand(9th))*100 = % of the demand increase or demand recovered.
+(demand(9th)-demand(2nd)/demand(2nd))*100 = % of the demand increase or demand recovered.
 Which is 11.46%
 
 2. forecast accuracy on 9 February
@@ -143,4 +143,30 @@ Actual demand TEU = 214 TEU
 Actual - Forecast = accuracy in +/-
 which is -33.8
 business interpretation on this calculation is overestimation by 33.8 TEU
-APE(Absolute percentage Error) = 
+APE(Absolute percentage Error) = 15.79% 
+
+Business Interpretation:
+2nd Feb - dropped TEU to 192
+9th Feb - recovered TEU till 214
+16th Feb - gone up TEU to 316
+therefore,
+February demand decline was temporary
+Key note: A sudden decline shouldn't automatically make us reduce future capacity plans. 
+          We need to distinguish a temporary fluctuation from a genuine change in demand.
+
+Investigating the 16th FEB recovery
+
+1. Demand Recovery
+(demand(16)-demand(9)/demand(9))*100 = % of the demand increase or demand recovered.
+which is 47.67%
+
+2. Forecast Accuracy on 16TH Feb
+we will see if there was an accuracy
+Forecasted demand TEU = 253.5 TEU
+Actual demand TEU = 316 TEU
+Actual - Forecast = accuracy in +/-
+which is + 62.5
+business interpretation on this calculation is Underestimated by 62.5 TEU
+APE(Absolute percentage Error) = 19.78%
+
+FORECAST ACCURACY = 100% - APE = 100% - 19.78% = 80.22%
