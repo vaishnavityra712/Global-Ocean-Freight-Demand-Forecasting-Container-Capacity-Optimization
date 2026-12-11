@@ -219,7 +219,7 @@ Week   | Actual    |    demand  | 	Forecast	Observation
 Demand is fluctuating significantly. 
 A simple moving-average forecast may lag behind these sudden changes.
 
-2. 2 March forecast performance
+2. 2 March forecast examining
 Actual = 332 TEU
 Forecast = 189.7 TEU
 - Forecast Error = 142.3
@@ -229,4 +229,23 @@ Interpretation
 - the underestimation was by 142.3
 - APE was 42.86%
 - Forecast accuracy is 100%-APE = 57.14%
+
+3. 9th March forecast examining
+Actual = 430
+Forecast = 279.6
+-Forecast Error =150.4
+-APE =34.97%
+Interpretation
+-The forecast was underestimated
+- Underestimation was by 150.4
+- Forecast Acccuracy = 100%-APE = 65.03%
+
+! image insert
+
+- During declining demand, the forecast was too high.
+- During recovering demand, the forecast was too low.
+- The forecast appears to lag behind changes in demand.
+a common limitation of moving-average forecasting.
+
+There has been a forecast Lag
 
