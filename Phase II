@@ -248,4 +248,63 @@ Interpretation
 a common limitation of moving-average forecasting.
 
 There has been a forecast Lag
+DOUBT:
+Now i had a doubt, which forecasting method would be accurate
+there is an average of Stable demand with random fluctuations so we can use Simple Exponential Smoothing? 
+or Holt's Linear Exponential Smoothing as there is an Consistent upward/downward trend? 
+and wouldn't these be a better option than WMA?
+But there's one important distinction: a series that fluctuates up and down does not necessarily have a trend.
+
+
+According to the observation :
+we can consider Simple Exponential Smoothing(SES) or Weighted Moving Average(WMA)
+but they function uniquely from each other
+WMA: you manually assigns weights such as 10%,20%,30% etc
+SES: The model uses a smoothening parameter called alpha(α) to determine how quickly it responds to new observations.
+     formula: F(t+1) = α × A(t) + (1 - α) × F(t)
+     F(t+1) = next period's forecast
+     A(t)   = current actual demand
+     F(t)   = Current forecast
+     α      = smoothing parameter between 0 and 1.
+A higher alpha makes the forecast react more quickly to recent demand.
+
+
+
+Therefore according to the problem statement,let's analyse which method fits our ocean Freight data.
+
+as per the exisiting data
+- demand increases
+- demand decreases
+- demand increases sharply
+- demand decreases sharply
+- demand increases again
+This is volatility, but these six observations alone do not establish a consistent upward or downward trend.
+
+This suggests that our forecasting model is smoothing out some of the sharp changes in demand.
+
+we will test both SES and WMA.
+
+WEIGHTED MOVING AVERAGE MODEL:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
