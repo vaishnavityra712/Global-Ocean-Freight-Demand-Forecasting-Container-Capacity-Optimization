@@ -170,3 +170,63 @@ business interpretation on this calculation is Underestimated by 62.5 TEU
 APE(Absolute percentage Error) = 19.78%
 
 FORECAST ACCURACY = 100% - APE = 100% - 19.78% = 80.22%
+
+
+Calculate the week-on-week demand change there fore checking for 23rd.
+
+1. Calculate Forecast Error on 23rd Feb
+Actual(23)-forecast(23)
+-78.6 which is overestimated.
+APE = 48.52%
+2. Week-on-week demand change
+Let's compare 16 February with 23 February
+(demand(23)-demand(16)/demand(23))*100 = -48.73%
+Demand declined by approximately 48.73% in one week.
+
+Observations:
+
+Week   | Actual    |    demand  | 	Forecast	Observation
+02-Feb |	192	    |    344.3	  |    Overestimated
+09-Feb |	214	    |    247.8	  |    Overestimated
+16-Feb |	316	    |    253.5	  |    Underestimated
+23-Feb |	162	    |    240.6	  |    Overestimated
+
+- Demand intitally declined
+- It recovered during the next 2 weeks
+- It then dropped sharply again on 23 February
+- The forecast struggled to respond to these flictuations
+
+This looks more like volatile weekly demand than a consistent recovery trend.
+Four observations alone aren't enough to establish the underlying cause.
+
+Further investigating the month of march as well to understand:
+
+Week   | Actual    |    demand  | 	
+23-Feb |	162	    |    240.6	  |    
+02-Mar |	332	    |    189.7	  |
+09-Mar | 430       |    279.6   |
+
+1. check the percentage increase on 2nd of March over 23rd Feb
+demand(2mar)-demand(23rdfeb)/demand(23rdfeb)*100 = 104.93%
+the demand increased by 104.93% from 23rd of feb to 2nd of march
+
+Week   | Actual    |    demand  | 	Forecast	Observation
+16-Feb |	316	    |    253.5	  |    +44.66%
+23-Feb |	162	    |    240.6	  |    -48.73%
+02-Mar | 332       |    189.7   |    +104.94
+09-Mar | 430       |    279.6   |    +29.51%
+
+Demand is fluctuating significantly. 
+A simple moving-average forecast may lag behind these sudden changes.
+
+2. 2 March forecast performance
+Actual = 332 TEU
+Forecast = 189.7 TEU
+- Forecast Error = 142.3
+- APE = 42.8%
+Interpretation
+- the forecast was underestimated
+- the underestimation was by 142.3
+- APE was 42.86%
+- Forecast accuracy is 100%-APE = 57.14%
+
