@@ -259,7 +259,7 @@ But there's one important distinction: a series that fluctuates up and down does
 According to the observation :
 we can consider Simple Exponential Smoothing(SES) or Weighted Moving Average(WMA)
 but they function uniquely from each other
-WMA: you manually assigns weights such as 10%,20%,30% etc
+WMA: you manually assigns weights such as 10%,20%,30% etc according to the most impacted timeline(eg: the recent week will be given the highest percentage then gradually less to the previous to the less recent weeks)
 SES: The model uses a smoothening parameter called alpha(α) to determine how quickly it responds to new observations.
      formula: F(t+1) = α × A(t) + (1 - α) × F(t)
      F(t+1) = next period's forecast
@@ -286,18 +286,56 @@ we will test both SES and WMA.
 
 WEIGHTED MOVING AVERAGE MODEL:
 
+1. Create the WMA_Model sheet.
+2. Copy the 43 dates and actual demand values.
+3. Enter the four weights somewhere to the right, for example H2:H5:
+   - H2 = 10%
+   - H3 = 20%
+   - H4 = 30%
+   - H5 = 40%
+Don't enter the WMA formulas yet.
+
+First, calculate the WMA forecast for 02-Feb-2026 yourself using the four observations above.
+for feb 2nd = 301.1
+for feb 9th = 253.2
+for feb 16th = 228.1
+Notice that the forecast increased from 228.1 to 252.6 because the latest actual demand increased to 316 TEU.
+for feb 23rd = 253.6
+for march 2nd = 221.6
+An interesting observation
+Actual demand on 23 February was 162 TEU, but the WMA forecast for 2 March is 221.6 TEU.
+Because WMA still considers the preceding three weeks, including the relatively high demand of 316 TEU on 16 February.
+This demonstrates that WMA can also experience forecasting lag, although recent observations receive greater influence.
+
+for mar 9th = 266.0
+for mar 16th = 335.6
+
+The WMA forecast increased from 266.0 to 335.6 because the latest actual demand was 430 TEU.
+This shows how the model responds to recent demand increases, although it still smooths out sudden peaks.
+
+
+Notice something important:
+- On 16 March, WMA responded to the increase in demand.
+- On 23 March, it still predicted relatively high demand because the previous weeks contained high values.
+- When actual demand suddenly fell to 232 TEU, WMA overestimated it considerably.
+This demonstrates that WMA responds to recent demand, but it cannot anticipate sudden reversals.
+
+
+SMA baseline:
 
 
 
+| MAPE   | WAPE   | Forecast_Bias |
+| ------ | ------ | ------------- |
+| 19.61% | 23.48% | 5.56%         |
+
+WMA baseline:
 
 
 
-
-
-
-
-
-
+| MAPE   | WAPE   | FORECAST_BIAS |
+| ------ | ------ | ------------- |
+| 23.91% | 22.43% | 1.38%         |
 
 
 
