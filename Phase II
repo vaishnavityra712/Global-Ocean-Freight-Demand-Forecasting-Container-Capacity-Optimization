@@ -338,9 +338,12 @@ WMA baseline:
 | 23.91% | 22.43% | 1.38%         |
 
 
-
-
-
+WMA model – performance scorecard:
+MAE - 62.27
+MAPE - 23.91%
+WAPE - 22.43%
+FORECAST_BIAS - +1.38%
+Forecast Bias -> Overall over-forecasting
 
 
 
