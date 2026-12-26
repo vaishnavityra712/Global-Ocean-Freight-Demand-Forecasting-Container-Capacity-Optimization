@@ -345,8 +345,14 @@ WAPE - 22.43%
 FORECAST_BIAS - +1.38%
 Forecast Bias -> Overall over-forecasting
 
+## important note:
 - MAPE tells us that the average weekly percentage error is.
 - WAPE tells us that the total error is equivalent to __% of total demand.
-
+The difference exists because MAPE gives equal importance to each week, while WAPE reflects the relative contribution of each week's volume.
+Why is this useful in ocean freight?
+Suppose you're planning container capacity across shipping routes.
+A low-volume route might have a high percentage error but a relatively small impact on total capacity.
+A high-volume route might have a smaller percentage error but a much larger impact on total TEU requirements.
+WAPE helps you understand the overall volume-weighted impact, while MAPE helps you assess the average percentage error across periods.
 
 
