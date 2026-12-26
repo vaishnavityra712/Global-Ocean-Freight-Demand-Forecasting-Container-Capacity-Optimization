@@ -345,7 +345,8 @@ WAPE - 22.43%
 FORECAST_BIAS - +1.38%
 Forecast Bias -> Overall over-forecasting
 
-
+- MAPE tells us that the average weekly percentage error is.
+- WAPE tells us that the total error is equivalent to __% of total demand.
 
 
 
