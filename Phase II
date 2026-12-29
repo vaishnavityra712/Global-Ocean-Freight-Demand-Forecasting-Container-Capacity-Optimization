@@ -345,6 +345,14 @@ WAPE - 22.43%
 FORECAST_BIAS - +1.38%
 Forecast Bias -> Overall over-forecasting
 
+important:
+The MAPE is 23.91%, while your WAPE is 22.43%.
+This means the average percentage error across individual weeks is higher than the volume-weighted error.
+Smaller-demand weeks have a greater influence on MAPE because each week receives equal weight,
+whereas WAPE gives larger-demand weeks greater influence.
+
+
+
 ## important note:
 - MAPE tells us that the average weekly percentage error is.
 - WAPE tells us that the total error is equivalent to __% of total demand.
@@ -354,5 +362,49 @@ Suppose you're planning container capacity across shipping routes.
 A low-volume route might have a high percentage error but a relatively small impact on total capacity.
 A high-volume route might have a smaller percentage error but a much larger impact on total TEU requirements.
 WAPE helps you understand the overall volume-weighted impact, while MAPE helps you assess the average percentage error across periods.
+
+let's Compare SMA and WMA:
+|        SMA baseline             |      |       |         WMA baseline            |
+|---------------------------------|      |       |---------------------------------|
+| MAPE   | WAPE   | Forecast_Bias |      |       | MAPE   | WAPE   | FORECAST_BIAS |
+| ------ | ------ | ------------- |      |       | ------ | ------ | ------------- |
+| 23.91% | 22.43% |   1.38%       |      |       | 19.61% | 23.48% |    5.56%      |
+
+Not yet an apples-to-apples comparison
+Why? as WMA has 39 forecast observations, while the original baseline metrics were calculated across 43 observations.
+** always compare models over the same evaluation period.
+this is 
+|        SMA baseline             |      |       |         WMA baseline            |
+|---------------------------------|      |       |---------------------------------|
+| MAPE   | WAPE   | Forecast_Bias |      |       | MAPE   | WAPE   | FORECAST_BIAS |
+| ------ | ------ | ------------- |      |       | ------ | ------ | ------------- |
+| 20.01% | 24.00% |   +4.00%      |      |       | 23.91% | 22.43% |    +1.38%     |
+
+
+WMA wins over SMA by 3/4 metrices 
+- Why is SMA better in MAPE but WMA better in WAPE?
+Remember the difference:
+- MAPE gives every week equal importance.
+- WAPE gives more importance to weeks with higher actual demand.
+results suggest that WMA may be performing better on aggregate demand volume, 
+while SMA performs better on the average percentage error across individual weeks.
+
+For ocean freight planning, both perspectives matter:
+MAPE: Are we forecasting individual weeks reasonably well?
+WAPE: How large is our total forecasting error relative to total TEU demand?
+
+neither metric should be considered in isolation.
+
+-Business implication
+WMA has a smaller net over-forecasting tendency, 
+which could help reduce the risk of systematically planning excess capacity.
+However, a low bias does not necessarily mean a model is accurate. Large over-forecasts and under-forecasts can cancel each other out.
+
+** For an ocean freight planning use case, 
+WMA is promising because of its lower absolute and volume-weighted errors. 
+But we need to validate whether this improvement holds on unseen data.
+
+move to Simple Exponential Smoothing (SES)
+
 
 
