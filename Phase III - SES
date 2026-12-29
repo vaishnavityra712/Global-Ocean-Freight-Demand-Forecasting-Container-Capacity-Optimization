@@ -1,0 +1,47 @@
+Our model development plan
+1. SMA
+status -  Completed
+2. WMA
+status -  Completed
+3. SES   
+   Test alpha values of 0.1, 0.2, 0.3, 0.4, 0.5 and so on.
+   
+4. Holt's Linear
+   Test whether incorporating a trend improves performance.
+   
+5. Final model selection
+   Compare all models using the same training and test periods.
+
+
+  The final 8 weeks (7 September–26 October) will be kept as unseen test data.
+- Use the first 35 weeks of the original 43-week dataset to build and tune SMA, WMA, SES and Holt’s Linear models.
+- Do not use the final 8 weeks to select model parameters or make modelling decisions.
+- Once all four models are ready, evaluate their forecasts against the actual demand in those same final 8 weeks.
+- Compare their performance using the same metrics: MAE, MAPE, WAPE and Forecast Bias.
+
+
+Create a new sheet named SES_Analysis.
+existing CNNGB-DEHAM - week dates and sum of actual demand
+Important: We will use the first 35 weeks (5 January–31 August) for model development. 
+The final 8 weeks (7 September–26 October) will stay untouched for testing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
